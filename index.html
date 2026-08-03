@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <h1>Random Password Generator</h1>
+  </nav>
+  <main>
+    <div class="content">
+      <div class="result">
+        <h2 id="result"></h2>
+      </div>
+      <div class="choices">
+        <h2>Include:</h2>
+        <label>
+          <input type="checkbox" id="lowercase">
+          Lowercase
+        </label>
+        <label>
+        <input type="checkbox" id="uppercase">
+          Uppercase
+        </label>
+        <label>
+        <input type="checkbox" id="numbers">
+          Numbers
+        </label>
+        <label>
+        <input type="checkbox" id="symbols">
+          Symbols
+        </label>
+      </div>
+      <button onclick = "generate()">GENERATE</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
